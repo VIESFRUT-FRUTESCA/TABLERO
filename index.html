@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Tablero</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css?v=2">
+</head>
+<body>
+<main id="acceso">
+  <form id="formulario" autocomplete="on">
+    <h1>Tablero de resultados</h1>
+    <p>Ingresa con tu usuario y contraseña.</p>
+    <label for="usuario">Usuario</label>
+    <input id="usuario" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <label for="clave">Contraseña</label>
+    <input id="clave" name="password" type="password" autocomplete="current-password" required>
+    <button id="entrar" type="submit">Entrar</button>
+    <p id="aviso" role="alert"></p>
+  </form>
+</main>
+<div id="app" hidden>
+  <header>
+    <div class="fila">
+      <div><h1 id="titulo"></h1><p id="subtitulo"></p></div>
+      <div class="filtros">
+        <label>Semana<select id="fSemana"></select></label>
+        <label>Hacienda<select id="fHacienda"></select></label>
+        <button id="bUsuarios" type="button" hidden>Usuarios</button><button id="bClave" type="button" hidden>Cambiar clave</button><button id="salir" type="button">Salir</button>
+      </div>
+    </div>
+    <nav id="pestanas" aria-label="Hojas del tablero"></nav>
+  </header>
+  <main id="contenido"></main>
+  <footer id="pie"></footer>
+</div>
+<dialog id="ventana"></dialog><div id="globo" hidden></div>
+<noscript>Este tablero necesita JavaScript.</noscript>
+<script src="app.js?v=2"></script><script src="cuentas.js?v=2"></script>
+</body>
+</html>
