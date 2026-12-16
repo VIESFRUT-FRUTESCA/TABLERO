@@ -1,0 +1,10 @@
+*
+!.gitignore
+!index.html
+!app.js
+!estilo.css
+!datos.json
+!cuentas.js
+!detalle.js
+!dibujo.js
+!hojas.js
